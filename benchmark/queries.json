@@ -1,0 +1,89 @@
+{
+  "k": 10,
+  "queries": [
+    {
+      "id": "n1",
+      "type": "name",
+      "query": "getUser",
+      "relevant": ["getUser"],
+      "note": "Exact symbol name — all phases should nail this."
+    },
+    {
+      "id": "n2",
+      "type": "name",
+      "query": "reserveStock function",
+      "relevant": ["reserveStock"],
+      "note": "Name + keyword."
+    },
+    {
+      "id": "n3",
+      "type": "name",
+      "query": "formatMoney helper",
+      "relevant": ["formatMoney"],
+      "note": "Name + keyword."
+    },
+    {
+      "id": "n4",
+      "type": "name",
+      "query": "cancelOrder",
+      "relevant": ["cancelOrder"],
+      "note": "Exact symbol name."
+    },
+    {
+      "id": "i1",
+      "type": "intent",
+      "query": "where do we charge a customer's credit card?",
+      "relevant": ["chargeCard", "authorize", "capture"],
+      "note": "chargeCard is lexical-easy; the gateway steps authorize/capture have no name overlap and are only reachable via the call graph (chargeCard -> stripeGateway)."
+    },
+    {
+      "id": "i2",
+      "type": "intent",
+      "query": "how is a new account registered?",
+      "relevant": ["createUser"],
+      "note": "No query token (account/register) appears in the code — pure intent match (account~user, register~create)."
+    },
+    {
+      "id": "i3",
+      "type": "intent",
+      "query": "notify the shopper that their order went through",
+      "relevant": ["sendOrderConfirmation"],
+      "note": "notify~send, shopper~buyer, went-through~confirmed — synonyms, not surface tokens."
+    },
+    {
+      "id": "i4",
+      "type": "intent",
+      "query": "put the items back on the shelf after a refund",
+      "relevant": ["releaseStock", "cancelOrder", "refund"],
+      "note": "put-back~release/restock; refund flow ties cancelOrder + refund."
+    },
+    {
+      "id": "i5",
+      "type": "intent",
+      "query": "fetch a user record by its id",
+      "relevant": ["getUser", "findById"],
+      "note": "fetch~get/find; findById has no 'fetch/get' overlap — recovered semantically (find) and via the repository call edge."
+    },
+    {
+      "id": "r1",
+      "type": "relational",
+      "query": "what is affected if I change validateOrder?",
+      "relevant": ["validateOrder", "placeOrder", "POST /orders"],
+      "note": "Blast radius — dependents across files. Impossible without the graph."
+    },
+    {
+      "id": "r2",
+      "type": "relational",
+      "query": "who calls chargeCard?",
+      "relevant": ["placeOrder"],
+      "note": "Instance-method call site. Plain CodeGraph getCallers(chargeCard) is EMPTY (resolves onto the singleton constant); only the bridged hybrid expansion recovers placeOrder."
+    },
+    {
+      "id": "r3",
+      "type": "relational",
+      "query": "what does placeOrder call?",
+      "relevant": ["validateOrder", "reserveStock", "sendOrderConfirmation", "chargeCard", "getUser"],
+      "note": "Callees, several through singleton services (chargeCard via paymentService, getUser via userService) that only the bridged expansion resolves."
+    }
+  ]
+}

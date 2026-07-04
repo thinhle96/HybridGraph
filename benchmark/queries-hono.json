@@ -1,0 +1,32 @@
+{
+  "k": 10,
+  "repo": "honojs/hono @ 82b321b",
+  "queries": [
+    { "id": "n1", "type": "name", "query": "compose",
+      "relevant": ["compose"], "note": "Exact symbol name (compose.ts)." },
+    { "id": "n2", "type": "name", "query": "mergePath",
+      "relevant": ["mergePath"], "note": "Exact symbol name (utils/url.ts)." },
+    { "id": "n3", "type": "name", "query": "getPath function",
+      "relevant": ["getPath"], "note": "Name + keyword (utils/url.ts)." },
+    { "id": "n4", "type": "name", "query": "parseBody",
+      "relevant": ["parseBody"], "note": "Exact symbol name (request.ts / utils/body.ts)." },
+
+    { "id": "i1", "type": "intent", "query": "customize the response returned when no route matches the request",
+      "relevant": ["notFound", "notFoundHandler"], "note": "notFound docstring: 'customize a Not Found Response'. Query avoids the exact name." },
+    { "id": "i2", "type": "intent", "query": "turn an incoming form submission into structured fields",
+      "relevant": ["parseFormData", "convertFormDataToBodyData"], "note": "Docstrings describe form parsing; query avoids the exact symbol names." },
+    { "id": "i3", "type": "intent", "query": "handle a thrown error and return a customized response",
+      "relevant": ["onError", "errorHandler"], "note": "onError docstring: 'handles an error and returns a customized Response'." },
+    { "id": "i4", "type": "intent", "query": "safely decode a percent-encoded URL, skipping malformed escapes",
+      "relevant": ["tryDecodeURI", "tryDecode"], "note": "tryDecodeURI docstring: 'apply decodeURI() ... skip invalid percent encoding'." },
+
+    { "id": "r1", "type": "relational", "query": "what does the Hono app fetch entry point call?",
+      "relevant": ["#dispatch"], "note": "callees(fetch@hono-base) = #dispatch." },
+    { "id": "r2", "type": "relational", "query": "who calls compose?",
+      "relevant": ["#dispatch", "route", "every"], "note": "callers(compose) = #dispatch, route, every (verified from edges)." },
+    { "id": "r3", "type": "relational", "query": "what does the route() grouping method call?",
+      "relevant": ["basePath", "compose"], "note": "callees(route@hono-base) = basePath, compose (verified from edges)." },
+    { "id": "r4", "type": "relational", "query": "what does #addRoute call when registering a route?",
+      "relevant": ["add", "mergePath"], "note": "callees(#addRoute) = router.add + mergePath (verified from edges)." }
+  ]
+}

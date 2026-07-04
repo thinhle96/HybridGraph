@@ -1,0 +1,669 @@
+{
+  "k": 10,
+  "repo": "honojs/hono @ 82b321b",
+  "generatedAt": "2026-07-03T16:45:04.793Z",
+  "overall": {
+    "baseline": {
+      "recallK": 0.2916666666666667,
+      "recall5": 0.16666666666666666,
+      "precisionK": 0.03333333333333333,
+      "mrr": 0.09375,
+      "tokens": 236.33333333333334,
+      "files": 367
+    },
+    "codegraph": {
+      "recallK": 0.6666666666666666,
+      "recall5": 0.40277777777777773,
+      "precisionK": 0.10000000000000002,
+      "mrr": 0.39791666666666664,
+      "tokens": 1203.4166666666667,
+      "files": 6.5
+    },
+    "hybrid": {
+      "recallK": 0.7083333333333334,
+      "recall5": 0.4861111111111111,
+      "precisionK": 0.10833333333333334,
+      "mrr": 0.36874999999999997,
+      "tokens": 1176.3333333333333,
+      "files": 6.916666666666667
+    }
+  },
+  "byType": {
+    "name": {
+      "baseline": {
+        "recallK": 0.75,
+        "recall5": 0.5,
+        "precisionK": 0.07500000000000001,
+        "mrr": 0.25,
+        "tokens": 227.75,
+        "files": 367
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "tokens": 1603,
+        "files": 4
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 0.875,
+        "tokens": 1674.5,
+        "files": 4.75
+      }
+    },
+    "intent": {
+      "baseline": {
+        "recallK": 0.125,
+        "recall5": 0,
+        "precisionK": 0.025,
+        "mrr": 0.03125,
+        "tokens": 235.75,
+        "files": 367
+      },
+      "codegraph": {
+        "recallK": 0.375,
+        "recall5": 0.125,
+        "precisionK": 0.07500000000000001,
+        "mrr": 0.09375,
+        "tokens": 1158.75,
+        "files": 8.25
+      },
+      "hybrid": {
+        "recallK": 0.5,
+        "recall5": 0.375,
+        "precisionK": 0.1,
+        "mrr": 0.125,
+        "tokens": 1000.25,
+        "files": 8.75
+      }
+    },
+    "relational": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "tokens": 245.5,
+        "files": 367
+      },
+      "codegraph": {
+        "recallK": 0.625,
+        "recall5": 0.08333333333333333,
+        "precisionK": 0.125,
+        "mrr": 0.1,
+        "tokens": 848.5,
+        "files": 7.25
+      },
+      "hybrid": {
+        "recallK": 0.625,
+        "recall5": 0.08333333333333333,
+        "precisionK": 0.125,
+        "mrr": 0.10625000000000001,
+        "tokens": 854.25,
+        "files": 7.25
+      }
+    }
+  },
+  "perQuery": {
+    "n1": {
+      "baseline": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 0.5,
+        "hits": 1,
+        "tokens": 200,
+        "files": 367,
+        "candidates": 10,
+        "found": [
+          "compose"
+        ],
+        "missed": []
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 1312,
+        "files": 7,
+        "candidates": 38,
+        "found": [
+          "compose"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 1540,
+        "files": 8,
+        "candidates": 35,
+        "found": [
+          "compose"
+        ],
+        "missed": []
+      }
+    },
+    "n2": {
+      "baseline": {
+        "recallK": 1,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.16666666666666666,
+        "hits": 1,
+        "tokens": 189,
+        "files": 367,
+        "candidates": 10,
+        "found": [
+          "mergepath"
+        ],
+        "missed": []
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 345,
+        "files": 3,
+        "candidates": 16,
+        "found": [
+          "mergepath"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 557,
+        "files": 3,
+        "candidates": 22,
+        "found": [
+          "mergepath"
+        ],
+        "missed": []
+      }
+    },
+    "n3": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 272,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "getpath"
+        ]
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 880,
+        "files": 3,
+        "candidates": 18,
+        "found": [
+          "getpath"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 711,
+        "files": 5,
+        "candidates": 26,
+        "found": [
+          "getpath"
+        ],
+        "missed": []
+      }
+    },
+    "n4": {
+      "baseline": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 0.3333333333333333,
+        "hits": 1,
+        "tokens": 250,
+        "files": 367,
+        "candidates": 10,
+        "found": [
+          "parsebody"
+        ],
+        "missed": []
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 1,
+        "hits": 1,
+        "tokens": 3875,
+        "files": 3,
+        "candidates": 27,
+        "found": [
+          "parsebody"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.1,
+        "mrr": 0.5,
+        "hits": 1,
+        "tokens": 3890,
+        "files": 3,
+        "candidates": 34,
+        "found": [
+          "parsebody"
+        ],
+        "missed": []
+      }
+    },
+    "i1": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 203,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "notfound",
+          "notfoundhandler"
+        ]
+      },
+      "codegraph": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 1028,
+        "files": 8,
+        "candidates": 30,
+        "found": [],
+        "missed": [
+          "notfound",
+          "notfoundhandler"
+        ]
+      },
+      "hybrid": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 862,
+        "files": 8,
+        "candidates": 42,
+        "found": [],
+        "missed": [
+          "notfound",
+          "notfoundhandler"
+        ]
+      }
+    },
+    "i2": {
+      "baseline": {
+        "recallK": 0.5,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.125,
+        "hits": 1,
+        "tokens": 250,
+        "files": 367,
+        "candidates": 10,
+        "found": [
+          "parseformdata"
+        ],
+        "missed": [
+          "convertformdatatobodydata"
+        ]
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 0.5,
+        "precisionK": 0.2,
+        "mrr": 0.25,
+        "hits": 2,
+        "tokens": 1542,
+        "files": 6,
+        "candidates": 38,
+        "found": [
+          "parseformdata",
+          "convertformdatatobodydata"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 0.5,
+        "precisionK": 0.2,
+        "mrr": 0.25,
+        "hits": 2,
+        "tokens": 1444,
+        "files": 8,
+        "candidates": 54,
+        "found": [
+          "parseformdata",
+          "convertformdatatobodydata"
+        ],
+        "missed": []
+      }
+    },
+    "i3": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 228,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "onerror",
+          "errorhandler"
+        ]
+      },
+      "codegraph": {
+        "recallK": 0.5,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.125,
+        "hits": 1,
+        "tokens": 1340,
+        "files": 10,
+        "candidates": 65,
+        "found": [
+          "errorhandler"
+        ],
+        "missed": [
+          "onerror"
+        ]
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 1,
+        "precisionK": 0.2,
+        "mrr": 0.25,
+        "hits": 2,
+        "tokens": 1159,
+        "files": 9,
+        "candidates": 71,
+        "found": [
+          "onerror",
+          "errorhandler"
+        ],
+        "missed": []
+      }
+    },
+    "i4": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 262,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "trydecodeuri",
+          "trydecode"
+        ]
+      },
+      "codegraph": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 725,
+        "files": 9,
+        "candidates": 14,
+        "found": [],
+        "missed": [
+          "trydecodeuri",
+          "trydecode"
+        ]
+      },
+      "hybrid": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 536,
+        "files": 10,
+        "candidates": 21,
+        "found": [],
+        "missed": [
+          "trydecodeuri",
+          "trydecode"
+        ]
+      }
+    },
+    "r1": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 249,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "#dispatch"
+        ]
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.1,
+        "hits": 1,
+        "tokens": 923,
+        "files": 8,
+        "candidates": 18,
+        "found": [
+          "#dispatch"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.1,
+        "hits": 1,
+        "tokens": 927,
+        "files": 8,
+        "candidates": 24,
+        "found": [
+          "#dispatch"
+        ],
+        "missed": []
+      }
+    },
+    "r2": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 222,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "#dispatch",
+          "route",
+          "every"
+        ]
+      },
+      "codegraph": {
+        "recallK": 1,
+        "recall5": 0.3333333333333333,
+        "precisionK": 0.3,
+        "mrr": 0.2,
+        "hits": 3,
+        "tokens": 741,
+        "files": 3,
+        "candidates": 42,
+        "found": [
+          "#dispatch",
+          "route",
+          "every"
+        ],
+        "missed": []
+      },
+      "hybrid": {
+        "recallK": 1,
+        "recall5": 0.3333333333333333,
+        "precisionK": 0.3,
+        "mrr": 0.2,
+        "hits": 3,
+        "tokens": 750,
+        "files": 3,
+        "candidates": 42,
+        "found": [
+          "#dispatch",
+          "route",
+          "every"
+        ],
+        "missed": []
+      }
+    },
+    "r3": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 257,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "basepath",
+          "compose"
+        ]
+      },
+      "codegraph": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 770,
+        "files": 9,
+        "candidates": 27,
+        "found": [],
+        "missed": [
+          "basepath",
+          "compose"
+        ]
+      },
+      "hybrid": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 777,
+        "files": 9,
+        "candidates": 31,
+        "found": [],
+        "missed": [
+          "basepath",
+          "compose"
+        ]
+      }
+    },
+    "r4": {
+      "baseline": {
+        "recallK": 0,
+        "recall5": 0,
+        "precisionK": 0,
+        "mrr": 0,
+        "hits": 0,
+        "tokens": 254,
+        "files": 367,
+        "candidates": 10,
+        "found": [],
+        "missed": [
+          "add",
+          "mergepath"
+        ]
+      },
+      "codegraph": {
+        "recallK": 0.5,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.1,
+        "hits": 1,
+        "tokens": 960,
+        "files": 9,
+        "candidates": 31,
+        "found": [
+          "mergepath"
+        ],
+        "missed": [
+          "add"
+        ]
+      },
+      "hybrid": {
+        "recallK": 0.5,
+        "recall5": 0,
+        "precisionK": 0.1,
+        "mrr": 0.125,
+        "hits": 1,
+        "tokens": 963,
+        "files": 9,
+        "candidates": 37,
+        "found": [
+          "mergepath"
+        ],
+        "missed": [
+          "add"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+# CodeGraph index is regenerated with `codegraph init benchmark/sample-app`
+benchmark/sample-app/.codegraph/
+*.log

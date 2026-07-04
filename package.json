@@ -1,0 +1,24 @@
+{
+  "name": "hybrid-graph-rag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hybrid Graph-RAG cho code, xây trên CodeGraph (hiện thực hóa Mục 5 của báo cáo). Kèm benchmark so sánh 3 giai đoạn: no-codegraph / codegraph / hybrid.",
+  "type": "module",
+  "scripts": {
+    "index:sample": "codegraph init benchmark/sample-app && codegraph index benchmark/sample-app",
+    "validate:store": "tsx benchmark/validate-store.ts",
+    "bench": "tsx benchmark/run.ts",
+    "demo:answer": "tsx benchmark/demo-answer.ts"
+  },
+  "dependencies": {
+    "sql.js": "^1.13.0"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^0.71.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.22.0",
+    "typescript": "^5.7.0"
+  }
+}
